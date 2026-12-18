@@ -5,12 +5,19 @@
 <p align="center">Track investments in rupees, trace a sale back to its purchases and test a price change before recording a trade.</p>
 
 <p align="center">
+  <strong><a href="#watch-the-demo">Watch the video (1:34)</a></strong> &nbsp; · &nbsp;
   <strong><a href="https://folio-e7b45.web.app/?demo=1">Open the interactive demo</a></strong> &nbsp; · &nbsp;
   <a href="https://folio-e7b45.web.app/">Sign in</a> &nbsp; · &nbsp;
   <a href="docs/FOLIO-4-HI.md">Demo guide in Hindi</a>
 </p>
 
 **Folio 4.0** · [Developer profile](https://github.com/ayushsharmaa1837490-del) · English and Hindi
+
+## Watch the demo
+
+Follow a 70-share sale through FIFO Replay, simulate a market drop and see the one-page PDF report. The video uses sample data and includes English narration.
+
+https://github.com/user-attachments/assets/6150da9f-4b4b-44f1-9bfe-d0e1c566616b
 
 ## Try Folio in three minutes
 
