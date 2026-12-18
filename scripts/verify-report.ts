@@ -1,0 +1,11 @@
+import { mkdirSync, writeFileSync } from 'node:fs';
+import type { State } from '../shared/types.js';
+import { seedDemo } from '../server/demo.js';
+import { fiscalYear, report } from '../server/engine.js';
+import { reportPdf } from '../server/reports.js';
+const state: State = { profile: { display_name: 'Demo investor', email: 'demo@example.com', currency: 'INR', long_term_days: 365, created_at: new Date().toISOString() }, transactions: [], prices: {}, revision: 0, demo: true };
+const demo = seedDemo(state);
+const result = report(demo, fiscalYear());
+mkdirSync('output', { recursive: true });
+writeFileSync('output/Folio-Sample-Report.pdf', await reportPdf(result));
+console.log(JSON.stringify({ matches: result.matches.length, total: result.total, output: 'output/Folio-Sample-Report.pdf' }));
